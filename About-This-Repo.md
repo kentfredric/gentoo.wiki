@@ -34,3 +34,11 @@ The idea being you can pull the large branch or the short one, depending on ener
 So if my `for-gentoo` branch gets overwhelming, you can just pull one side branch,
 and I'll rebase-it out of existence in `for-gentoo` and you can do it when you get around to it ;) 
 
+## Recommended `./.git/config` entry:
+
+```ini
+[remote "kentfredric"]
+   url = https://github.com/kentfredric/gentoo.git
+   fetch = +refs/heads/for-gentoo:refs/remotes/kentfredric/for-gentoo
+   fetch = +refs/heads/kentnl/*:refs/remotes/kentfredric/kentnl/*
+```
