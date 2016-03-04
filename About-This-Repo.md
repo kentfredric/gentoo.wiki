@@ -23,9 +23,14 @@ C' = A..C rebased onto B
 D  =       "subject 
 ```
 
-The idea being you can pull the large branch or the short one, depending on energy.
-
 I will:
 * Upon request, re-publish all branches rebased against latest upstream ( I have an automation script )
 * Upon seeing your propagations/merges, re-base all branches, eliminating redundant ones.
+
+## Too much to pull?
+
+The idea being you can pull the large branch or the short one, depending on energy.
+
+So if my `for-gentoo` branch gets overwhelming, you can just pull one side branch,
+and I'll rebase-it out of existence in `for-gentoo` and you can do it when you get around to it ;) 
 
