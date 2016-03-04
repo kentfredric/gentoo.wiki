@@ -1,0 +1,31 @@
+This is `kent\n` 's Gentoo Repo Fork.
+
+Workflow is as follows:
+
+* topic branches vs `gentoo/master` are stored in `kentnl/`
+* each finished topic branch is regularly rebased against `gentoo/master`
+* `for-gentoo` is regularly reconstructed by linearising and fast-forwarding
+  all branches in `kentnl/`
+
+So, for example:
+```
+
+--A              # upstream/master
+   \b-----B      # kentfredric/kentnl/fix-foo
+    \c----C      # kentfredric/kentnl/fix-bar
+     \b'----B'c'----C'  # kentfredric/for-gentoo
+
+A = Gentoo
+B = Gentoo ... Subject dev-perl/Foo
+C = Gentoo ... Subject dev-perl/Bar
+B' = A..B rebased onto A
+C' = A..C rebased onto B
+D  =       "subject 
+```
+
+The idea being you can pull the large branch or the short one, depending on energy.
+
+I will:
+* Upon request, re-publish all branches rebased against latest upstream ( I have an automation script )
+* Upon seeing your propagations/merges, re-base all branches, eliminating redundant ones.
+
