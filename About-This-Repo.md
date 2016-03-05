@@ -23,6 +23,9 @@ C' = A..C rebased onto B
 D  =       "subject 
 ```
 
+In real life, this tends to look like:
+![](http://i.imgur.com/KlsTVAa.png)
+
 I will:
 * Upon request, re-publish all branches rebased against latest upstream ( I have an automation script )
 * Upon seeing your propagations/merges, re-base all branches, eliminating redundant ones.
