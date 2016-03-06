@@ -37,6 +37,17 @@ The idea being you can pull the large branch or the short one, depending on ener
 So if my `for-gentoo` branch gets overwhelming, you can just pull one side branch,
 and I'll rebase-it out of existence in `for-gentoo` and you can do it when you get around to it ;) 
 
+## Interdependent Branches
+In some cases, 2 branches may modify the same files in ways repeated git rebasing refuses to play nice with.
+In such cases, I'll create "dependent" branches that continue from child branches to eliminate this source of conflict.
+
+Eg:
+![](http://i.imgur.com/LYUQ9gi.png)
+
+Here, all 3 shown in a run modified sequential lines in `profiles/updates/1Q-2016` which introduced
+merge conflicts, and the last required modifying files relocated in the second.
+
+
 ## Recommended `./.git/config` entry:
 
 ```ini
